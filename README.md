@@ -16,7 +16,7 @@ Certified in **Artificial Intelligence** (AKTI) and **JavaScript** (Certiport / 
 
 ---
 
-## 🚀 What Sets Me Apart
+## 🚀 My Approach
 
 **🤖 Agentic AI Architect:** I design and ship *Digital FTE systems* — autonomous AI workers that execute complex, multi-step business workflows without human intervention. Using Claude API, MCP (Model Context Protocol), custom plugins and hooks, I build agents that don't just respond — they *act*.
 
@@ -90,7 +90,7 @@ I believe the best software is built through curiosity, collaboration, and a com
 ---
 
 ## 📬 Let's Connect
-
+<div align="center">
 <p>
   <a href="mailto:amnaiftikhar413@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -114,7 +114,7 @@ I believe the best software is built through curiosity, collaboration, and a com
 </p>
 
 > *"I'm not chasing trends — I'm building at the frontier."*
-
+</div>
 ---
 
 <div align="center">
